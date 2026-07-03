@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30-Day Python Roadmap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <nav class="topbar" aria-label="Primary">
+            <a class="brand" href="#top" aria-label="30-Day Python Roadmap home">Py30</a>
+            <div class="nav-actions">
+                <a href="#roadmap">Roadmap</a>
+                <a href="#projects">Projects</a>
+                <a href="#daily-checklist">Daily</a>
+                <a href="#faq">FAQ</a>
+                <a href="#checklist">Checklist</a>
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">Dark</button>
+            </div>
+        </nav>
+
+        <section class="hero-grid" id="top">
+            <div class="hero-copy">
+                <p class="eyebrow">Beginner to confident</p>
+                <h1>The Complete 30-Day Python + Coding Foundations Course</h1>
+                <p class="hero-text">A practical month-long plan with theory, code, common mistakes, practice tasks, GitHub habits, and project rebuilds.</p>
+                <div class="hero-buttons">
+                    <a class="primary-button" href="#roadmap">Start learning</a>
+                    <a class="secondary-button" href="#projects">View projects</a>
+                </div>
+            </div>
+            <aside class="code-stage" aria-label="Coding course preview">
+                <div class="editor-window">
+                    <div class="window-bar">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <pre><code><span class="code-dim"># 30 days. 4 projects. Daily practice.</span>
+def learn_python(day):
+    if day <= 30:
+        build_project()
+        solve_problem()
+        git_commit()
+    return "confident coder"
+
+print(learn_python(30))</code></pre>
+                </div>
+                <div class="terminal-window">
+                    <span>$ python roadmap.py</span>
+                    <strong>Month 1 complete</strong>
+                </div>
+            </aside>
+        </section>
+    </header>
+
+    <main>
+        <section class="course-intro" aria-labelledby="course-method">
+            <div>
+                <p class="eyebrow">How to use it</p>
+                <h2 id="course-method">The 3-pass method</h2>
+            </div>
+            <div class="method-grid">
+                <article>
+                    <span>01</span>
+                    <h3>Read the theory</h3>
+                    <p>Understand what each concept does and why it exists before memorizing syntax.</p>
+                </article>
+                <article>
+                    <span>02</span>
+                    <h3>Type the code</h3>
+                    <p>Build muscle memory by typing examples yourself, character by character.</p>
+                </article>
+                <article>
+                    <span>03</span>
+                    <h3>Break it on purpose</h3>
+                    <p>Change values, remove punctuation, and read errors so debugging feels normal.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="dashboard" id="roadmap" aria-labelledby="roadmap-title">
+            <div class="section-heading">
+                <p class="eyebrow">Interactive plan</p>
+                <h2 id="roadmap-title">30-day roadmap</h2>
+            </div>
+
+            <div class="toolbar" aria-label="Roadmap filters">
+                <input id="searchInput" type="search" placeholder="Search days, topics, projects...">
+                <div class="filter-group" role="group" aria-label="Week filters">
+                    <button class="filter-button active" type="button" data-week="all">All</button>
+                    <button class="filter-button" type="button" data-week="1">Week 1</button>
+                    <button class="filter-button" type="button" data-week="2">Week 2</button>
+                    <button class="filter-button" type="button" data-week="3">Week 3</button>
+                    <button class="filter-button" type="button" data-week="4">Week 4</button>
+                </div>
+            </div>
+
+            <div class="progress-shell">
+                <div>
+                    <span id="progressText">0 of 30 days complete</span>
+                    <strong id="progressPercent">0%</strong>
+                </div>
+                <div class="progress-track" aria-hidden="true">
+                    <span id="progressBar"></span>
+                </div>
+                <div class="progress-extras">
+                    <span id="streakText">Streak: 0 days</span>
+                    <form class="repo-form" id="repoForm">
+                        <label for="repoInput">GitHub repo</label>
+                        <input id="repoInput" type="url" placeholder="https://github.com/you/repo">
+                        <button type="submit">Save</button>
+                        <a id="repoLink" href="#" target="_blank" rel="noreferrer" hidden>Open repo</a>
+                    </form>
+                </div>
+            </div>
+
+            <div class="roadmap-layout">
+                <div class="day-list" id="dayList" aria-label="Roadmap days"></div>
+                <article class="detail-panel" id="detailPanel" aria-live="polite"></article>
+            </div>
+        </section>
+
+        <section class="projects" id="projects" aria-labelledby="projects-title">
+            <div class="section-heading">
+                <p class="eyebrow">Build from memory</p>
+                <h2 id="projects-title">Core projects</h2>
+            </div>
+            <div class="project-grid">
+                <article>
+                    <h3>Calculator</h3>
+                    <p>Variables, operators, input parsing, branching, and division-by-zero handling.</p>
+                </article>
+                <article>
+                    <h3>Multiplication table</h3>
+                    <p>For loops, range boundaries, formatted output, and repetition logic.</p>
+                </article>
+                <article>
+                    <h3>Temperature converter</h3>
+                    <p>Functions, return values, branching, and clean conversion formulas.</p>
+                </article>
+                <article>
+                    <h3>Number guessing game</h3>
+                    <p>Loops, functions, modules, counters, and win/loss flow.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="daily-checklist" id="daily-checklist" aria-labelledby="daily-checklist-title">
+            <div class="section-heading">
+                <p class="eyebrow">Day-to-day routine</p>
+                <h2 id="daily-checklist-title">Daily learning checklist</h2>
+            </div>
+            <div class="daily-grid">
+                <label><input type="checkbox"> Read today's theory slowly</label>
+                <label><input type="checkbox"> Type every code example yourself</label>
+                <label><input type="checkbox"> Break the code and understand the error</label>
+                <label><input type="checkbox"> Finish the practice task</label>
+                <label><input type="checkbox"> Save the file with a clear name</label>
+                <label><input type="checkbox"> Commit changes to Git</label>
+                <label><input type="checkbox"> Push progress to GitHub</label>
+                <label><input type="checkbox"> Write one note about what you learned</label>
+            </div>
+        </section>
+
+        <section class="faq" id="faq" aria-labelledby="faq-title">
+            <div class="section-heading">
+                <p class="eyebrow">F and Q</p>
+                <h2 id="faq-title">Frequently asked questions</h2>
+            </div>
+            <div class="faq-list">
+                <details open>
+                    <summary>Can I finish this in more than 30 days?</summary>
+                    <p>Yes. If you only have 30-45 minutes daily, stretch each roadmap day into two calendar days. Strong basics matter more than speed.</p>
+                </details>
+                <details>
+                    <summary>Do I need paid tools?</summary>
+                    <p>No. Python, VS Code, Git, GitHub, HackerRank, LeetCode, and GeeksforGeeks are enough to follow this plan.</p>
+                </details>
+                <details>
+                    <summary>Should I copy the code or type it?</summary>
+                    <p>Type it yourself. Copying helps recognition, but typing builds recall, confidence, and debugging skill.</p>
+                </details>
+                <details>
+                    <summary>What should I do if I get stuck?</summary>
+                    <p>Try for 20-30 minutes, read the error carefully, break the problem into smaller parts, then use a hint only for the part that blocks you.</p>
+                </details>
+                <details>
+                    <summary>When should I start DSA?</summary>
+                    <p>Start after you can rebuild the calculator, multiplication table, temperature converter, and guessing game without looking at old code.</p>
+                </details>
+            </div>
+        </section>
+
+        <section class="checklist" id="checklist" aria-labelledby="checklist-title">
+            <div class="section-heading">
+                <p class="eyebrow">End of month</p>
+                <h2 id="checklist-title">Confidence checklist</h2>
+            </div>
+            <ul>
+                <li>Comfortable with variables, operators, conditionals, loops, and functions.</li>
+                <li>Four working projects pushed to GitHub with a clear README.</li>
+                <li>Daily Git and GitHub habit built through small commits.</li>
+                <li>15-20+ HackerRank Easy problems solved.</li>
+                <li>Can explain return vs print without checking notes.</li>
+            </ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
